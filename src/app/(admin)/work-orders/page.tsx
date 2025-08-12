@@ -104,7 +104,7 @@ function WorkOrderListPage() {
                     >
                         Show
                     </ButtonLink>
-                    {role === 'admin' && item.status === "pending" && (
+                    {role === 'ppic' && item.status === "pending" && (
                         <ButtonLink
                             href={`/work-orders/${item.id}/edit`}
                             variant="warning"
@@ -113,7 +113,7 @@ function WorkOrderListPage() {
                             Edit
                         </ButtonLink>
                     )}
-                    {role === 'admin' && item.status === "pending" && (
+                    {role === 'ppic' && item.status === "pending" && (
                         <Button
                             onClick={() => handleDelete(item.id)}
                             variant="danger"

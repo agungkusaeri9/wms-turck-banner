@@ -87,7 +87,6 @@ function StockInList() {
                     title="Stock In History"
                     headerRight={
                         <>
-                            <ButtonLink href={`stock-ins/scan-qrcode`} variant="info" size="xs" >Scan Qr Code</ButtonLink>
                             <FilterStockIn filter={filter} setFilter={setFilter} />
                             <ExportStockIn filter={filter} />
                         </>
