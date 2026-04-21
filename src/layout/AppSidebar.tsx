@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useRef, useState, useCallback } from "react";
+import React, { useEffect, useRef, useState, useCallback, useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -86,7 +86,7 @@ const AppSidebar: React.FC = () => {
     return roles.includes(userRole as string);
   };
 
-  const navItems: NavItem[] = [
+  const navItems: NavItem[] = useMemo(() => [
     {
       icon: <GridIcon />,
       name: "Dashboard",
@@ -175,7 +175,7 @@ const AppSidebar: React.FC = () => {
       ],
       roles: ["admin"]
     },
-  ];
+  ], [uncompletedKanbansCount, remindersCount]);
 
   const renderMenuItems = (
     navItems: NavItem[],
@@ -363,7 +363,7 @@ const AppSidebar: React.FC = () => {
     if (!submenuMatched) {
       setOpenSubmenu(null);
     }
-  }, [pathname, isActive]);
+  }, [pathname, isActive, navItems]);
 
   useEffect(() => {
     // Set the height of the submenu items when the submenu is opened

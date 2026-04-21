@@ -265,16 +265,16 @@ export default function LamppConfigPage() {
 
   const LampCard = ({ 
      title, state, setState, 
-     animId, setAnimId, 
-     colorId, setColorId,
-     colorIdleId, setColorIdleId,
+     animId, 
+     colorId,
+     colorIdleId,
      deviceId
   }: { 
      title: string; 
      state: boolean; setState: (val: boolean) => void; 
-     animId: number; setAnimId: (val: number) => void;
-     colorId: number; setColorId: (val: number) => void;
-     colorIdleId: number; setColorIdleId: (val: number) => void;
+     animId: number;
+     colorId: number;
+     colorIdleId: number;
      deviceId: number;
   }) => {
     
@@ -635,10 +635,10 @@ export default function LamppConfigPage() {
       <div>
         <h2 className="text-sm font-semibold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-4">Individual Lights</h2>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
-          <LampCard title="Lamp 1" state={lamp1} setState={setLamp1} animId={anim1} setAnimId={setAnim1} colorId={color1} setColorId={setColor1} colorIdleId={colorIdle1} setColorIdleId={setColorIdle1} deviceId={4} />
-          <LampCard title="Lamp 2" state={lamp2} setState={setLamp2} animId={anim2} setAnimId={setAnim2} colorId={color2} setColorId={setColor2} colorIdleId={colorIdle2} setColorIdleId={setColorIdle2} deviceId={5} />
-          <LampCard title="Lamp 3" state={lamp3} setState={setLamp3} animId={anim3} setAnimId={setAnim3} colorId={color3} setColorId={setColor3} colorIdleId={colorIdle3} setColorIdleId={setColorIdle3} deviceId={6} />
-          <LampCard title="Lamp 4" state={lamp4} setState={setLamp4} animId={anim4} setAnimId={setAnim4} colorId={color4} setColorId={setColor4} colorIdleId={colorIdle4} setColorIdleId={setColorIdle4} deviceId={7} />
+          <LampCard title="Lamp 1" state={lamp1} setState={setLamp1} animId={anim1} colorId={color1} colorIdleId={colorIdle1} deviceId={4} />
+          <LampCard title="Lamp 2" state={lamp2} setState={setLamp2} animId={anim2} colorId={color2} colorIdleId={colorIdle2} deviceId={5} />
+          <LampCard title="Lamp 3" state={lamp3} setState={setLamp3} animId={anim3} colorId={color3} colorIdleId={colorIdle3} deviceId={6} />
+          <LampCard title="Lamp 4" state={lamp4} setState={setLamp4} animId={anim4} colorId={color4} colorIdleId={colorIdle4} deviceId={7} />
         </div>
       </div>
 
