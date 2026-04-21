@@ -113,7 +113,7 @@ function WorkOrderListPage() {
                             Edit
                         </ButtonLink>
                     )}
-                    {role === 'ppic' && item.status === "pending" && (
+                    {/* {role === 'ppic' && item.status === "pending" && (
                         <Button
                             onClick={() => handleDelete(item.id)}
                             variant="danger"
@@ -121,7 +121,14 @@ function WorkOrderListPage() {
                         >
                             Delete
                         </Button>
-                    )}
+                    )} */}
+                    <Button
+                        onClick={() => handleDelete(item.id)}
+                        variant="danger"
+                        size="xs"
+                    >
+                        Delete
+                    </Button>
                 </div>
             ),
         },

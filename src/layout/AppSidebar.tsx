@@ -166,6 +166,15 @@ const AppSidebar: React.FC = () => {
       requiresAuth: true,
       roles: ["admin"]
     },
+    {
+      icon: <DatabaseIcon />,
+      name: "Config",
+      subItems: [
+        { name: "Lampp", path: "/config/lampp" },
+        { name: "Webhook", path: "/config/webhook" },
+      ],
+      roles: ["admin"]
+    },
   ];
 
   const renderMenuItems = (
